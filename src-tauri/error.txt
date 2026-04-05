@@ -1,0 +1,6 @@
+    Updating crates.io index
+error: no matching package found
+searched package name: `llama_cpp_2`
+perhaps you meant:      llama-cpp-2
+location searched: crates.io index
+required by package `tauri-appsuper-suite-soberania-digital v0.1.0 (D:\Proyectos\ProyectosNegocio\SuperSuite-SoberaniaDigital\src-tauri)`
